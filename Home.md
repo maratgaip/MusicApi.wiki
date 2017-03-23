@@ -1,6 +1,3 @@
-## Documentation
-
-
 ## User CRUD
 
 Get all Users:
